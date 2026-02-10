@@ -55,4 +55,4 @@ http://127.0.0.1:8000
 
 ## API Documentation
 - Swagger UI: http://127.0.0.1:8000/docs
-- ReDoc: http://127.0.0.1:8000/redoc
+- ReDoc: http://127.0.0.1:8000/redoc# job-application-tracker-api
